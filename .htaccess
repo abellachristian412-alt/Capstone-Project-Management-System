@@ -1,0 +1,6 @@
+# One-time setup scripts from the first install. They create accounts with
+# publicly known passwords or rebuild data, and must never run from a
+# browser. Run them from the command line if they are ever needed again.
+<FilesMatch "^(create_default_rubrics|create_teacher_account|create_test_accounts|setup_database|setup_database_fixed)\.php$">
+    Require all denied
+</FilesMatch>

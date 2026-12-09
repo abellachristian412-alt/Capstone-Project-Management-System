@@ -1,0 +1,12 @@
+# Local secrets
+/config/config.php
+
+# Uploaded files (keep the folder, ignore its contents)
+/uploads/documents/*
+!/uploads/documents/.gitkeep
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/settings.local.json
